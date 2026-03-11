@@ -1,0 +1,28 @@
+<h1>Registro de Usuarios</h1>
+
+<h3>Crear Usuario</h3>
+
+<input type="text" placeholder="Username" [(ngModel)]="nuevoUsuario.username">
+<input type="password" placeholder="Password" [(ngModel)]="nuevoUsuario.password">
+
+<button (click)="crearUsuario()">Crear</button>
+
+<hr>
+
+<h3>Lista de usuarios</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Username</th>
+    </tr>
+  </thead>
+
+ <tbody>
+  <tr *ngFor="let usuario of usuarios">
+    <td>{{ usuario.id }}</td>
+    <td>{{ usuario.username }}</td>
+  </tr>
+</tbody>
+</table>
